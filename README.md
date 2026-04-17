@@ -103,14 +103,12 @@ will ship when the engine gap is closed. Tracked separately.
 
 ## How this fits the market position
 
-Under the hard anonymity constraint (no named author, no personal
-credentials), this framework is the primary source of authority. The
-strategy document at `/home/delimit/delimit-private/strategy/` captures
-the full plan. Short version:
+The framework is the primary source of authority: anyone can reproduce
+a control by running the engine against the fixture. Four principles:
 
 1. Authority comes from reproducible tool output, not a person.
 2. The framework is a public good (CC-BY-4.0), published under the
    `delimit-ai` org.
-3. Unsolicited audit reports reference DGF control IDs when documenting
-   how the framework would have prevented a recent public API breakage.
+3. Audit reports reference DGF control IDs when documenting how the
+   framework would have prevented a public API breakage.
 4. Every audit is signed by the org, not a person.

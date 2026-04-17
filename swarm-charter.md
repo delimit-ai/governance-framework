@@ -1,9 +1,10 @@
-# Delimit Swarm Governance Charter — v0.1.0
+# Delimit Swarm Governance Charter — v1.0.0
 
-**Status**: draft, founder-approved 2026-04-14 (LED-966 deliberation)
+**Status**: published, 2026-04-17
 **Scope**: all autonomous multi-model work performed by the Delimit platform
-**Authority**: the multi-model deliberation engine (`delimit_deliberate`) is the central decision-making body — the "queen bee"
+**Authority**: the multi-model deliberation engine is the central decision-making body — the "queen"
 **Parent framework**: companion document to the Delimit Governance Framework (DGF)
+**License**: CC-BY-4.0
 
 ---
 
@@ -109,7 +110,10 @@ The following actions MUST stop and re-confirm with the founder at the moment of
 - Publishing to npm
 - Changing license validation or storage format
 
-Pre-approval of a plan does NOT extend to unforeseen escalations. See `/home/delimit/delimit-private/postmortems/2026-04-07-v1.9.0-ruleset-bypass.md`.
+Pre-approval of a plan does NOT extend to unforeseen escalations. When
+a planned step hits an unexpected gate (branch protection, ruleset,
+account switch, force-push), the agent must stop and re-confirm at the
+moment of escalation — not retroactively.
 
 ## Audit trail
 
@@ -132,15 +136,21 @@ This charter is versioned. Amendments require:
 3. Mention in the weekly changelog
 4. No amendment may be applied retroactively — amendments take effect from the commit date forward
 
-## Known gaps (as of v0.1.0)
+## Known gaps (as of v1.0.0)
 
-- Worker pool v1 not implemented. Workers are currently only the founder's interactive Claude session.
-- Mobile approval channel not deployed.
-- Email approval channel blocked on DMARC DNS record (documented in `docs/EMAIL_DELIVERABILITY.md`).
-- `deliberation.policy.yaml` enforced for model filtering; threshold enforcement (min-models-per-scope) is logged but not blocking. Blocking enforcement lands in v0.2.
-- Dashboard event stream (`app.delimit.ai`) not live.
+Worker authority is currently **read-only**. Workers draft work-orders;
+execution stays with the overseer. The following gaps must close before
+any expansion of worker authority beyond read-only operations:
 
-These gaps are tracked as P0/P1 ledger items and must close before any expansion of worker authority beyond read-only operations.
+- **Mobile approval channel** not deployed. Email + dashboard are the approval surfaces.
+- **Deliberation threshold enforcement**. `deliberation.policy.yaml` is enforced for model filtering; blocking enforcement of the min-models-per-scope threshold is logged but advisory. Blocking enforcement lands in v1.1.
+- **Dashboard approval inbox** — in development, not yet live.
+
+Closed since v0.1.0:
+
+- Worker pool v1 (read-only drafters) — shipped, bounded by an allow/deny tool list.
+- Email approval channel — DMARC/SPF/DKIM passing, approval loop operational.
+- Public charter — this document, published under `delimit-ai/governance-framework`.
 
 ---
 
@@ -148,6 +158,7 @@ These gaps are tracked as P0/P1 ledger items and must close before any expansion
 
 Cite this charter in DGF reports and external audits as:
 
-> Delimit Swarm Governance Charter v0.1.0, delimit-ai, 2026-04-14.
+> Delimit Swarm Governance Charter v1.0.0, delimit-ai, 2026-04-17.
+> https://github.com/delimit-ai/governance-framework/blob/main/swarm-charter.md
 
-License pending: CC-BY-4.0 planned upon move to the dedicated `delimit-ai/governance-framework` repo.
+Licensed CC-BY-4.0. Use, adapt, extend — with attribution.
