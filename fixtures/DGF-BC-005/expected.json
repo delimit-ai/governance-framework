@@ -1,0 +1,12 @@
+{
+  "control_id": "DGF-BC-005",
+  "expect_breaking": true,
+  "expected_changes": [
+    {
+      "type": "enum_value_removed",
+      "path_contains": "status",
+      "severity": "high"
+    }
+  ],
+  "expected_semver": "MAJOR"
+}

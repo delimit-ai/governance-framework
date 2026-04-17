@@ -1,0 +1,8 @@
+{
+  "control_id": "DGF-BC-011",
+  "expect_breaking": true,
+  "expected_changes": [
+    {"type": "security_removed", "path_contains": "/admin/users", "severity": "high"}
+  ],
+  "expected_semver": "MAJOR"
+}

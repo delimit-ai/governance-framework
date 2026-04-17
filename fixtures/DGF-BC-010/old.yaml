@@ -1,0 +1,22 @@
+openapi: 3.0.0
+info:
+  title: DGF-BC-010 fixture — param removed
+  version: 1.0.0
+paths:
+  /search:
+    get:
+      summary: Search
+      parameters:
+        - name: q
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: locale
+          in: query
+          required: false
+          schema:
+            type: string
+      responses:
+        '200':
+          description: OK

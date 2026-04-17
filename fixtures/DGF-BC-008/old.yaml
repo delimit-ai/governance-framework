@@ -1,0 +1,27 @@
+openapi: 3.0.0
+info:
+  title: DGF-BC-008 fixture — required body field added
+  version: 1.0.0
+paths:
+  /payments:
+    post:
+      summary: Create payment
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Payment'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Payment:
+      type: object
+      required: [amount, currency]
+      properties:
+        amount:
+          type: integer
+        currency:
+          type: string

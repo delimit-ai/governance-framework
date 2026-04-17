@@ -1,0 +1,12 @@
+{
+  "control_id": "DGF-BC-001",
+  "expect_breaking": true,
+  "expected_changes": [
+    {
+      "type": "endpoint_removed",
+      "path": "/users/{id}",
+      "severity": "high"
+    }
+  ],
+  "expected_semver": "MAJOR"
+}

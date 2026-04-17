@@ -1,0 +1,12 @@
+{
+  "control_id": "DGF-BC-004",
+  "expect_breaking": true,
+  "expected_changes": [
+    {
+      "type": "type_changed",
+      "path_contains": "total_cents",
+      "severity": "high"
+    }
+  ],
+  "expected_semver": "MAJOR"
+}

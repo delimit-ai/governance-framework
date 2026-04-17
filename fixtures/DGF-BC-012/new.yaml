@@ -1,0 +1,20 @@
+openapi: 3.0.0
+info:
+  title: DGF-BC-012 fixture — maxLength decreased
+  version: 2.0.0
+paths:
+  /profile:
+    post:
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                bio:
+                  type: string
+                  maxLength: 250
+      responses:
+        '200':
+          description: OK

@@ -1,0 +1,8 @@
+{
+  "control_id": "DGF-BC-014",
+  "expect_breaking": true,
+  "expected_changes": [
+    {"type": "response_removed", "path_contains": "/items"}
+  ],
+  "expected_semver": "MAJOR"
+}

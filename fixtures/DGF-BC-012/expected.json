@@ -1,0 +1,8 @@
+{
+  "control_id": "DGF-BC-012",
+  "expect_breaking": true,
+  "expected_changes": [
+    {"type": "max_length_decreased", "path_contains": "bio"}
+  ],
+  "expected_semver": "MAJOR"
+}

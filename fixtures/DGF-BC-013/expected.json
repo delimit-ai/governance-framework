@@ -1,0 +1,8 @@
+{
+  "control_id": "DGF-BC-013",
+  "expect_breaking": true,
+  "expected_changes": [
+    {"type": "min_length_increased", "path_contains": "password"}
+  ],
+  "expected_semver": "MAJOR"
+}

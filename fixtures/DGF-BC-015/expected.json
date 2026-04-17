@@ -1,0 +1,8 @@
+{
+  "control_id": "DGF-BC-015",
+  "expect_breaking": true,
+  "expected_changes": [
+    {"type": "security_scope_removed", "path_contains": "/posts"}
+  ],
+  "expected_semver": "MAJOR"
+}

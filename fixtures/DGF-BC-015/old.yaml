@@ -1,0 +1,25 @@
+openapi: 3.0.0
+info:
+  title: DGF-BC-015 fixture — oauth2 scope removed
+  version: 1.0.0
+paths:
+  /posts:
+    post:
+      summary: Create post
+      security:
+        - oauth2: [read, write, admin]
+      responses:
+        '201':
+          description: Created
+components:
+  securitySchemes:
+    oauth2:
+      type: oauth2
+      flows:
+        authorizationCode:
+          authorizationUrl: https://example.com/oauth/authorize
+          tokenUrl: https://example.com/oauth/token
+          scopes:
+            read: Read access
+            write: Write access
+            admin: Admin access

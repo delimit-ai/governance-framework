@@ -1,0 +1,11 @@
+openapi: 3.0.0
+info:
+  title: DGF-BC-014 fixture — response code removed
+  version: 2.0.0
+paths:
+  /items:
+    post:
+      summary: Create item
+      responses:
+        '201':
+          description: Created new

@@ -1,0 +1,17 @@
+openapi: 3.0.0
+info:
+  title: DGF-BC-002 fixture — required param added
+  version: 1.0.0
+paths:
+  /search:
+    get:
+      summary: Search
+      parameters:
+        - name: q
+          in: query
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Search results

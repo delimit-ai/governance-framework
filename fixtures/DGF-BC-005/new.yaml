@@ -1,0 +1,21 @@
+openapi: 3.0.0
+info:
+  title: DGF-BC-005 fixture — enum value removed
+  version: 2.0.0
+paths:
+  /orders:
+    post:
+      summary: Create order
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                status:
+                  type: string
+                  enum: [pending, paid, shipped, cancelled]
+      responses:
+        '201':
+          description: Created

@@ -1,0 +1,12 @@
+{
+  "control_id": "DGF-BC-002",
+  "expect_breaking": true,
+  "expected_changes": [
+    {
+      "type": "required_param_added",
+      "path_contains": "/search",
+      "severity": "high"
+    }
+  ],
+  "expected_semver": "MAJOR"
+}

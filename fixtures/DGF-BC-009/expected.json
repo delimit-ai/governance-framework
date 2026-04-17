@@ -1,0 +1,8 @@
+{
+  "control_id": "DGF-BC-009",
+  "expect_breaking": true,
+  "expected_changes": [
+    {"type": "method_removed", "path_contains": "/users/{id}", "severity": "high"}
+  ],
+  "expected_semver": "MAJOR"
+}

@@ -1,0 +1,21 @@
+openapi: 3.0.0
+info:
+  title: DGF-BC-013 fixture — minLength increased
+  version: 1.0.0
+paths:
+  /signup:
+    post:
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [password]
+              properties:
+                password:
+                  type: string
+                  minLength: 8
+      responses:
+        '201':
+          description: Created

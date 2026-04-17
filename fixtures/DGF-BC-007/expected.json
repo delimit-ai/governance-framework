@@ -1,0 +1,8 @@
+{
+  "control_id": "DGF-BC-007",
+  "expect_breaking": true,
+  "expected_changes": [
+    {"type": "param_required_changed", "path_contains": "/reports", "severity": "high"}
+  ],
+  "expected_semver": "MAJOR"
+}

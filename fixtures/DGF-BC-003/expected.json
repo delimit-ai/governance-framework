@@ -1,0 +1,12 @@
+{
+  "control_id": "DGF-BC-003",
+  "expect_breaking": true,
+  "expected_changes": [
+    {
+      "type": "field_removed",
+      "path_contains": "legacy_phone",
+      "severity": "high"
+    }
+  ],
+  "expected_semver": "MAJOR"
+}
