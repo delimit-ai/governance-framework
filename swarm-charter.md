@@ -1,6 +1,6 @@
-# Delimit Swarm Governance Charter — v1.0.0
+# Delimit Swarm Governance Charter — v1.1.0
 
-**Status**: published, 2026-04-17
+**Status**: published, 2026-04-17 (v1.0.0) · updated 2026-04-17 (v1.1.0)
 **Scope**: all autonomous multi-model work performed by the Delimit platform
 **Authority**: the multi-model deliberation engine is the central decision-making body — the "queen"
 **Parent framework**: companion document to the Delimit Governance Framework (DGF)
@@ -136,21 +136,22 @@ This charter is versioned. Amendments require:
 3. Mention in the weekly changelog
 4. No amendment may be applied retroactively — amendments take effect from the commit date forward
 
-## Known gaps (as of v1.0.0)
+## Known gaps (as of v1.1.0)
 
 Worker authority is currently **read-only**. Workers draft work-orders;
 execution stays with the overseer. The following gaps must close before
 any expansion of worker authority beyond read-only operations:
 
 - **Mobile approval channel** not deployed. Email + dashboard are the approval surfaces.
-- **Deliberation threshold enforcement**. `deliberation.policy.yaml` is enforced for model filtering; blocking enforcement of the min-models-per-scope threshold is logged but advisory. Blocking enforcement lands in v1.1.
-- **Dashboard approval inbox** — in development, not yet live.
+- **Worker pool v2** (gated execution) — design underway, not yet live. Will allow workers to execute approved work-orders against a bounded scope without the overseer having to paste the command by hand.
 
 Closed since v0.1.0:
 
 - Worker pool v1 (read-only drafters) — shipped, bounded by an allow/deny tool list.
 - Email approval channel — DMARC/SPF/DKIM passing, approval loop operational.
 - Public charter — this document, published under `delimit-ai/governance-framework`.
+- Dashboard approval inbox — live at `app.delimit.ai/dashboard/inbox` for Pro users.
+- Deliberation threshold enforcement — `deliberation.policy.yaml` is now **blocking** for strategic + social scope. Grok participates as a tiebreaker only when chat-login models split on a strategic/social question.
 
 ---
 
@@ -158,7 +159,7 @@ Closed since v0.1.0:
 
 Cite this charter in DGF reports and external audits as:
 
-> Delimit Swarm Governance Charter v1.0.0, delimit-ai, 2026-04-17.
+> Delimit Swarm Governance Charter v1.1.0, delimit-ai, 2026-04-17.
 > https://github.com/delimit-ai/governance-framework/blob/main/swarm-charter.md
 
 Licensed CC-BY-4.0. Use, adapt, extend — with attribution.
